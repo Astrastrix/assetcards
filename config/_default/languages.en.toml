@@ -13,6 +13,7 @@ title = "ASSET Cards"
   # secondaryLogo = "img/secondary-logo.png"
   # description = "My awesome website"
   # copyright = "Copy, _right?_ :thinking_face:"
+  copyright = "ASSET Cards&reg; and Orrery Designs&reg; are registered trade marks of Orrery Designs. &copy; { year } Orrery Designs. All rights reserved."
 
 [params.author]
   name = "Orrery Designs"

@@ -3,7 +3,7 @@ title: "ASSET Cards"
 date: 2026-05-01
 author: "Orrery Designs"
 ---
-{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_self" >}}
+{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
 
@@ -46,6 +46,6 @@ a fast-paced, pocket-sized card game that sneakily teaches you how to escape the
 
 ---
 
-{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_self" >}}
+{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}

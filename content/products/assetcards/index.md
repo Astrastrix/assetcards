@@ -2,7 +2,7 @@
 title: "ASSET Cards"
 draft: false
 featured: true
-weight: 1
+weight: 10
 summary: The world's best financial literacy card game.
 layout: simple
 ---
@@ -20,7 +20,7 @@ Build assets, manage expenses, avoid debt traps, and grow your passive income as
 Whether you're playing with family, friends, students, or clients, every round delivers strategy, laughs, and valuable money lessons that stick.
 
 <div align="center">
-{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_self" >}}
+{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
 </div>
@@ -93,7 +93,7 @@ One deck. Endless "aha!" moments.
 
 ## Ready to Play?
 
-{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_self" >}}
+{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
 </div>
