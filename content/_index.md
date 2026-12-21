@@ -1,13 +1,19 @@
 ---
-title: "ASSET Cards"
+title: "ASSET Cards®"
+description: ""
 date: 2026-05-01
 author: "Orrery Designs"
 ---
+<div align="center">
+$34.95 AUD (incl. GST)
+<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
+<p><a href="/shipping+returns">Shipping & returns details</a>
+</div>
 
-![Asset Cards](../assets/img/deck+cards.png)
+![ASSET Cards®](../assets/img/deck+cards.png)
 
 ---
 
@@ -17,7 +23,7 @@ Buy Now! {{< icon "cart" >}}
 
 ---
 
-## ASSET Cards
+## ASSET Cards®
 
 a fast-paced, pocket-sized card game that sneakily teaches you how to escape the paycheque-to-paycheque trap. Appropriate for ages 10+ and solo-playable or with up to four players.
 
@@ -46,6 +52,11 @@ a fast-paced, pocket-sized card game that sneakily teaches you how to escape the
 
 ---
 
+<div align="center">
+$34.95 AUD (incl. GST)
+<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
+<p><a href="/shipping+returns">Shipping & returns details</a>
+</div>

@@ -1,28 +1,32 @@
 ---
-title: "ASSET Cards"
+title: "ASSET Cards®"
+description: ""
+summary: "The card game that makes money skills actually click."
 draft: false
 featured: true
 weight: 10
-summary: The world's best financial literacy card game.
 layout: simple
 ---
 
 <div align="center">
-<img src="Featured-deckSpread.png" alt="Asset Cards" width="50%">
+<img src="Featured-deckSpread.png" alt="ASSET Cards®" width="50%">
 
 ## Stack Your Future.
 </div>
 
-ASSET Cards is a fast-paced financial literacy card game that teaches real-world money skills through play.
+ASSET Cards® is a fast-paced financial literacy card game that teaches real-world money skills through play.
 
-Build assets, manage expenses, avoid debt traps, and grow your passive income as you race toward financial freedom. Designed for ages 10+, ASSET Cards transforms complex financial concepts into a fun, competitive, and easy-to-learn experience.
+Build assets, manage expenses, avoid debt traps, and grow your passive income as you race toward financial freedom. Designed for ages 10+, ASSET Cards® transforms complex financial concepts into a fun, competitive, and easy-to-learn experience.
 
 Whether you're playing with family, friends, students, or clients, every round delivers strategy, laughs, and valuable money lessons that stick.
 
 <div align="center">
+$34.95 AUD (incl. GST)
+<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
+<p><a href="/shipping+returns">Shipping & returns details</a>
 </div>
 
 ---
@@ -55,7 +59,7 @@ Easy to learn. Hard to put down.
 
 ## What's Included
 
-- Full ASSET Cards deck (106 dual-function playing cards & 4 player reference cards)
+- Full ASSET Cards® deck (106 dual-function playing cards & 4 player reference cards)
 - Rule sheet
 - Fast-paced gameplay for 1–4 players
 - Average 20-minute playtime
@@ -75,15 +79,15 @@ Easy to learn. Hard to put down.
 
 ## Australian Made
 
-ASSET Cards was proudly designed, tested, and manufactured in Australia using Australian-owned businesses.
+ASSET Cards® was proudly designed, tested, and manufactured in Australia using Australian-owned businesses.
 
 ---
 
-## Why ASSET Cards?
+## Why ASSET Cards®?
 
 Most people are never taught how money actually works.
 
-ASSET Cards was created to make financial literacy simple, social, and engaging — helping players build confidence with money in a way that feels more like game night than homework.
+ASSET Cards® was created to make financial literacy simple, social, and engaging — helping players build confidence with money in a way that feels more like game night than homework.
 
 One deck. Endless "aha!" moments.
 
@@ -93,7 +97,10 @@ One deck. Endless "aha!" moments.
 
 ## Ready to Play?
 
+$34.95 AUD (incl. GST)
+<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
+<p><a href="/shipping+returns">Shipping & returns details</a>
 </div>

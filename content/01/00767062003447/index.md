@@ -1,5 +1,6 @@
 ---
-title: "Financial Literacy Lessons in your hand!"
+title: "Financial literacy lessons in your hand!"
+description: ""
 date: 2026-10-22
 draft: false
 # Custom variables to block robots
@@ -60,7 +61,7 @@ New to the game? Start with the quick-start cards. They cover starting values, t
 
 ## Great for classrooms, workshops and family game night
 
-ASSET Cards started out as a game for a friend's kids and now has courses built around it, designed for facilitators and perfect for highschoolers in Years 11-12.
+ASSET Cards® started out as a game for a friend's kids and now has courses built around it, designed for facilitators and perfect for highschoolers in Years 11-12.
 
 - **Teachers and trainers:** A course consisting of 12x 70 minute modules where each module covers financial literacy fundementals.<!--[See the classroom course and licensing](/products/flcourse)-->
 - **Parents:** play a round with your kids and let the conversation about money start naturally.
@@ -70,4 +71,12 @@ ASSET Cards started out as a game for a friend's kids and now has courses built 
 
 ## Ready to play?
 
-{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}Buy Now! {{< icon "cart" >}}{{< /button >}} · <!--[Teaching resources](/products/flcourse) ·--> {{< button href="https://tr.ee/vS8KOi0HEy" target="_blank" >}}Get in Touch{{< /button >}}
+<div align="center">
+$34.95 AUD (incl. GST)
+<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
+{{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
+Buy Now! {{< icon "cart" >}}
+{{< /button >}}
+<p><a href="/shipping+returns">Shipping & returns details</a>
+<p><br><!--[Teaching resources](/products/flcourse) ·--> {{< button href="mailto:contact@assetcards.com.au" target="_blank" >}}Get in Touch{{< /button >}}
+</div>

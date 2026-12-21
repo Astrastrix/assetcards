@@ -1,6 +1,6 @@
 ---
 title: "How to Play"
-description: "How to play ASSET Cards, the world's best financial literacy card game"
+description: "How to play ASSET Cards®, the card game that makes money skills actually click."
 date: "2026-02-07"
 aliases: ["how-to-play", "play-assetcards"]
 layout: "simple"

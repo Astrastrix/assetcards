@@ -2,7 +2,7 @@ disabled = false
 locale = "en"
 label = "English"
 weight = 1
-title = "ASSET Cards"
+title = "ASSET Cards®"
 
 [params]
   displayName = "EN"
@@ -13,17 +13,17 @@ title = "ASSET Cards"
   # secondaryLogo = "img/secondary-logo.png"
   # description = "My awesome website"
   # copyright = "Copy, _right?_ :thinking_face:"
-  copyright = "ASSET Cards&reg; and Orrery Designs&reg; are registered trade marks of Orrery Designs. &copy; { year } Orrery Designs. All rights reserved."
+  copyright = "ASSET Cards&reg; and Orrery Designs&reg; are registered trade marks of Orrery Designs. &copy; { year } Orrery Designs. All rights reserved. contact@assetcards.com.au"
 
 [params.author]
   name = "Orrery Designs"
-  email = "contact@asstecards.com.au"
+  email = "contact@assetcards.com.au"
   image = "img/logo.png"
   imageQuality = 96
   headline = "Stack your future!"
 #   bio = "The fast-paced card game that teaches financial literacy through play."
   links = [
-    { email = "mailto:contact@asstecards.com.au" },
+    { email = "mailto:contact@assetcards.com.au" },
 #     { link = "https://link-to-some-website.com/" },
 #     { amazon = "https://www.amazon.com/hz/wishlist/ls/wishlist-id" }, # Link to Amazon product
 #     { apple = "https://www.apple.com" },
@@ -40,7 +40,7 @@ title = "ASSET Cards"
 #     { gitlab = "https://gitlab.com/username" },
 #     { google = "https://www.google.com/" },
 #     { hashnode = "https://username.hashnode.dev" },
-    { instagram = "https://instagram.com/asstecards" },
+    { instagram = "https://instagram.com/assetcards" },
 #     { itch-io = "https://username.itch.io" },
 #     { keybase = "https://keybase.io/username" },
 #     { keyoxide = "https://keyoxide.org/URI" },

@@ -1,6 +1,7 @@
 ---
 title: "Colour Instruction Sheet"
-summary: "A full-colour set of instructions for printing and playing ASSET Cards."
+description: ""
+summary: "A full-colour set of instructions for printing and playing ASSET Cards®."
 aliases: ["downloads", "downloads-assetcards", "financial-tracker"]
 layout: "simple"
 ---

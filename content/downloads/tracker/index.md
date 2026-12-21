@@ -1,6 +1,7 @@
 ---
 title: "Financial Tracker"
-summary: "A Simple free-flow financial tracker for playing ASSET Cards, this is great for average players."
+description: ""
+summary: "A Simple free-flow financial tracker for playing ASSET Cards®, this is great for average players."
 aliases: ["downloads", "downloads-assetcards", "financial-tracker"]
 layout: "simple"
 ---

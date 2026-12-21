@@ -31,7 +31,7 @@ enableRobotsTXT = true
 
   [params.logo]
     main = "images/logo.png"
-    alt = "ASSET Cards Logo"
+    alt = "ASSET Cards® Logo"
 
     # The size parameter is the class name of tailwindcss
     # https://tailwindcss.com/
@@ -45,12 +45,12 @@ enableRobotsTXT = true
     fontawesome = true
 
   [params.homepage_meta_tags]
-    meta_description = "The world's best financial literacy card game."
+    meta_description = "The card game that makes money skills actually click."
     meta_og_title = "ASSET Cards"
     meta_og_type = "website"
     meta_og_url = "https://assetcards.com.au"
     meta_og_image = "images/logo.png"
-    meta_og_description = "The world's best financial literacy card game."
+    meta_og_description = "The card game that makes money skills actually click."
     meta_instagram_card = "summary_large_image"
     meta_instagram_site = "@assetcards"
     meta_instagram_creator = "@assetcards"

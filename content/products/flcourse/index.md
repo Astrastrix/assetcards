@@ -1,14 +1,15 @@
 ---
 title: "Financial Literacy Course"
+description: ""
+summary: "A 12-module financial literacy course for Years 11-12, built around ASSET Cards®."
 draft: true
 featured: true
 weight: 9
-summary: A 12-module financial literacy course for Years 11-12, built around ASSET Cards.
 layout: simple
 ---
 
 <div align="center">
-<img src="Featured-courseSpread.png" alt="ASSET Cards Financial Literacy Course" width="50%">
+<img src="Featured-courseSpread.png" alt="ASSET Cards® Financial Literacy Course" width="50%">
 
 ## Money skills students actually use.
 </div>
@@ -31,7 +32,7 @@ Each module follows the same simple structure, so teachers can prepare quickly a
 
 1. **Hook:** a real-world question that gets students talking
 2. **Australian example:** the concept in a situation students recognise
-3. **Play:** a focused round of ASSET Cards with a rule that brings the concept to life
+3. **Play:** a focused round of ASSET Cards® with a rule that brings the concept to life
 4. **Reveal:** students discover the lesson hidden in what just happened
 5. **Debrief:** a quick knowledge check
 6. **Exit:** two or three key takeaways to remember
@@ -71,7 +72,7 @@ Students don't memorise the lesson. They experience it first, and then name it.
 - **Pre- and post-course quiz** so you can see what students learned
 - **Curriculum mapping** to help you show where the course fits
 - **Teacher onboarding guide** so a new teacher can run Module 1 with confidence
-- **5 ASSET Cards decks** to play with
+- **5 ASSET Cards® decks** to play with
 - **Support and material updates** for 12 months
 
 You may reprint the materials for your enrolled students.
@@ -102,7 +103,7 @@ You may reprint the materials for your enrolled students.
 
 ## Why This Course?
 
-Players from age 8 to their late 80s have played ASSET Cards and learned something. The game started out as a way to teach a friend's kids about money, and the course takes the same idea into the classroom: lessons that stick because students *played* them.
+Players from age 8 to their late 80s have played ASSET Cards® and learned something. The game started out as a way to teach a friend's kids about money, and the course takes the same idea into the classroom: lessons that stick because students *played* them.
 
 <!-- Add a quote from a pilot teacher here once you have one. Don't publish results until you have them. -->
 
@@ -112,8 +113,8 @@ Players from age 8 to their late 80s have played ASSET Cards and learned somethi
 
 ## Want to See It First?
 
-Request a pilot pack, or talk to us about running ASSET Cards in your school or workshop.
+Request a pilot pack, or talk to us about running ASSET Cards® in your school or workshop.
 
-{{< button href="https://tr.ee/vS8KOi0HEy" target="_blank" >}}
+{{< button href="mailto:contact@assetcards.com.au" target="_blank" >}}
 Get in Touch
 {{< /button >}}
