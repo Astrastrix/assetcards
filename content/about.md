@@ -86,7 +86,7 @@ After trying every finance game I could get my hands on, I realised none of them
 
 So I designed ASSET Cards® to fill that gap — a portable, fast-paced game that teaches you how to think about money like someone who’s *financially free*.
 
-## Completely Aussie! <span style="font-size: 2rem;">{{< icon "ausflag" >}}</span>
+## Completely Aussie!
 
 ASSET Cards® is 100% Australian — designed, developed, and manufactured right here at home by Aussie-owned businesses. Game testing was done by everyday Australians too, making this game as true blue as it gets.
 
