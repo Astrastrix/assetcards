@@ -1,6 +1,6 @@
 ---
 title: "Shipping & Returns"
-description: ""
+description: "ASSET Cards® shipping and returns: Australia-wide delivery with Australia Post, quick dispatch, a 30-day return window and your consumer guarantee rights."
 draft: false
 layout: simple
 ---

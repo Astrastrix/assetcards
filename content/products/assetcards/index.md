@@ -1,6 +1,6 @@
 ---
-title: "ASSET Cards®"
-description: ""
+title: "ASSET Cards®: Financial Literacy Card Game"
+description: "ASSET Cards®: 106 dual-function cards, 4 reference cards and a rule sheet. Teaches assets, passive income and risk in 20 minutes. Ages 10+, 1-4 players."
 summary: "The card game that makes money skills actually click."
 draft: false
 featured: true
@@ -9,7 +9,7 @@ layout: simple
 ---
 
 <div align="center">
-<img src="Featured-deckSpread.png" alt="ASSET Cards®" width="50%">
+<img src="Featured-deckSpread.png" alt="A spread of ASSET Cards® playing cards" width="50%">
 
 ## Stack Your Future.
 </div>
@@ -22,11 +22,11 @@ Whether you're playing with family, friends, students, or clients, every round d
 
 <div align="center">
 $34.95 AUD (incl. GST)
-<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
+<br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping+returns">Shipping & returns details</a>
+<p><a href="/shipping-returns">Shipping & returns details</a>
 </div>
 
 ---
@@ -98,9 +98,9 @@ One deck. Endless "aha!" moments.
 ## Ready to Play?
 
 $34.95 AUD (incl. GST)
-<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
+<br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping+returns">Shipping & returns details</a>
+<p><a href="/shipping-returns">Shipping & returns details</a>
 </div>

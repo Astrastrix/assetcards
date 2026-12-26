@@ -59,7 +59,7 @@
 
 [[footer]]
   name = "Shipping & Returns"
-  pageRef = "shipping+returns"
+  pageRef = "shipping-returns"
   weight = 10
 
 # [[footer]]

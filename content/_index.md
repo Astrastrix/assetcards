@@ -1,24 +1,24 @@
 ---
-title: "ASSET Cards®"
-description: ""
+title: "ASSET Cards® | by Orrery Designs®"
+description: "ASSET Cards® is a pocket-sized financial literacy card game for ages 10+. Play solo or with up to 4 players in about 20 minutes. Made in Australia."
 date: 2026-05-01
 author: "Orrery Designs"
 ---
 <div align="center">
 $34.95 AUD (incl. GST)
-<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
+<br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping+returns">Shipping & returns details</a>
+<p><a href="/shipping-returns">Shipping & returns details</a>
 </div>
 
-![ASSET Cards®](../assets/img/deck+cards.png)
+![The ASSET Cards® deck with a selection of cards laid out](../assets/img/deck+cards.png)
 
 ---
 
 <div align="center">
-<img src="adp.png" alt="Age, Duration, & Number of Players" width="66%" />
+<img src="adp.png" alt="Ages 10 and up, about 20 minutes, 1 to 4 players" width="66%" />
 </div>
 
 ---
@@ -54,9 +54,9 @@ a fast-paced, pocket-sized card game that sneakily teaches you how to escape the
 
 <div align="center">
 $34.95 AUD (incl. GST)
-<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
+<br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping+returns">Shipping & returns details</a>
+<p><a href="/shipping-returns">Shipping & returns details</a>
 </div>

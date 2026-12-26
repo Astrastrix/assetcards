@@ -73,10 +73,10 @@ ASSET Cards® started out as a game for a friend's kids and now has courses buil
 
 <div align="center">
 $34.95 AUD (incl. GST)
-<br>Standard shipping from $10.20 · Dispatch in 1–2 business days<p>
+<br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping+returns">Shipping & returns details</a>
+<p><a href="/shipping-returns">Shipping & returns details</a>
 <p><br><!--[Teaching resources](/products/flcourse) ·--> {{< button href="mailto:contact@assetcards.com.au" target="_blank" >}}Get in Touch{{< /button >}}
 </div>

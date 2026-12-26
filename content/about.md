@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "ASSET Cards®, the card game that makes money skills actually click."
+description: "Meet Orrery Designs® and creator Daniel Hicks. Why ASSET Cards® was made to teach money skills to classrooms, families and mentors. Made in Australia."
 aliases: ["about-us", "about-assetcards", "contact"]
 layout: "simple"
 ---
@@ -54,7 +54,7 @@ ASSET Cards® introduces players to:
 In ASSET Cards®, every paycheque is a choice: Invest, save, and spend — or survive. Outwit your expenses and grow your passive income until you’re financially free. Through clever gameplay and replayable randomness, players learn without even realising they’re learning. It’s fun first, financial education second — and that’s what makes it powerful. One deck, four players, infinite “aha!” moments.
 
 <div align="center">
-<img src="/deckmockup.png" alt="mockup" width="50%" />
+<img src="/deckmockup.png" alt="Mockup of the ASSET Cards® deck box" width="50%">
 </div>
 
 ### Designed for
@@ -72,7 +72,7 @@ It’s easy to carry, quick to explain, and flexible enough to stop mid-game for
 
 ### About the Creator
 
-<img src="/daniel.jpg" alt="Daniel" style="float: left; margin-right: 10px; width: 33%;" >
+<img src="/daniel.jpg" alt="Daniel Hicks, creator of ASSET Cards®" style="float: left; margin-right: 10px; width: 33%;">
 
 Hi, I’m Daniel Hicks — and I created ASSET Cards® to solve a problem I kept seeing again and again: Too many people are __smart, capable, and hard-working…__ but still feel stuck in the paycheque-to-paycheque cycle. And the worst part? Most of us were never taught how money actually works.
 

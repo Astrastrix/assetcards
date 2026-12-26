@@ -1,5 +1,5 @@
 ---
 title: "Downloads"
-description: "Download tracking sheets and other useful ASSET Cards® tools, for the card game that makes money skills actually click."
+description: "Free printable ASSET Cards® downloads: three financial trackers for different ages and skill levels, plus colour and black-and-white instruction sheets."
 aliases: ["downloads", "downloads-assetcards", "financial-tracker"]
 ---
