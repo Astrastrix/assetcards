@@ -1,6 +1,6 @@
 ---
 title: "Financial literacy lessons in your hand!"
-description: ""
+description: "ASSET Cards® is a deck of financial literacy lessons in your hand. Invest, save, spend or survive. 1-4 players, ages 10+, about 20 minutes."
 date: 2026-10-22
 draft: false
 # Custom variables to block robots
@@ -22,7 +22,7 @@ That's right! You're holding not just another game, but a deck of Financial Lite
 
 In ASSET Cards® you start with a job, some bills and a dream. Each turn you decide: **invest, save, spend, or survive.**
 
-- **Outwit your expenses.** Food, travel, entertainment and other liabilites all take their slice.
+- **Outwit your expenses.** Food, travel, entertainment and other liabilities all take their slice.
 - **Build passive income.** Buy businesses and properties that pay you while you sleep, and shares to grow and trade.
 - **Race to financial freedom.** Be the first to cover your expenses with passive income.
 
@@ -61,9 +61,9 @@ New to the game? Start with the quick-start cards. They cover starting values, t
 
 ## Great for classrooms, workshops and family game night
 
-ASSET Cards® started out as a game for a friend's kids and now has courses built around it, designed for facilitators and perfect for highschoolers in Years 11-12.
+ASSET Cards® started out as a game for a friend's kids and now has courses built around it, designed for facilitators and perfect for high schoolers in Years 11-12.
 
-- **Teachers and trainers:** A course consisting of 12x 70 minute modules where each module covers financial literacy fundementals.<!--[See the classroom course and licensing](/products/flcourse)-->
+- **Teachers and trainers:** A course consisting of 12x 70 minute modules where each module covers financial literacy fundamentals.<!--[See the classroom course and licensing](/products/flcourse)-->
 - **Parents:** play a round with your kids and let the conversation about money start naturally.
 - **Workplaces and community groups:** a friendly way to open up money conversations.
 
@@ -72,11 +72,11 @@ ASSET Cards® started out as a game for a friend's kids and now has courses buil
 ## Ready to play?
 
 <div align="center">
-$34.95 AUD (incl. GST)
+$34.95 AUD
 <br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping-returns">Shipping & returns details</a>
+<p><a href="/shipping-returns/">Shipping & returns details</a>
 <p><br><!--[Teaching resources](/products/flcourse) ·--> {{< button href="mailto:contact@assetcards.com.au" target="_blank" >}}Get in Touch{{< /button >}}
 </div>

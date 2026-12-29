@@ -5,7 +5,7 @@ date: 2026-05-01
 author: "Orrery Designs"
 ---
 <div align="center">
-$34.95 AUD (incl. GST)
+$34.95 AUD
 <br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
@@ -53,7 +53,7 @@ a fast-paced, pocket-sized card game that sneakily teaches you how to escape the
 ---
 
 <div align="center">
-$34.95 AUD (incl. GST)
+$34.95 AUD
 <br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}

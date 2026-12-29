@@ -8,7 +8,7 @@ layout: "simple"
 ---
 <div class="pdf-container">
 <object data="/InstructionsKA4.pdf#view=fitH" type="application/pdf">
-<iframe src="/InstructionsKA4.pdf#view=fitH">
+<iframe src="/InstructionsKA4.pdf#view=fitH" title="Black & White Instruction Sheet (PDF)">
   <p>This browser does not support PDFs. Please download the PDF to view it:</p>
 </iframe>
 </object>

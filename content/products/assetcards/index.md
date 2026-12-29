@@ -21,7 +21,7 @@ Build assets, manage expenses, avoid debt traps, and grow your passive income as
 Whether you're playing with family, friends, students, or clients, every round delivers strategy, laughs, and valuable money lessons that stick.
 
 <div align="center">
-$34.95 AUD (incl. GST)
+$34.95 AUD
 <br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
@@ -97,7 +97,7 @@ One deck. Endless "aha!" moments.
 
 ## Ready to Play?
 
-$34.95 AUD (incl. GST)
+$34.95 AUD
 <br>Standard shipping from $10.20 · Dispatch in 2-3 business days<p>
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}

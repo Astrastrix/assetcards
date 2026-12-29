@@ -8,7 +8,7 @@ layout: "simple"
 ---
 <div class="pdf-container">
 <object data="/FinanceTrackerA4.pdf#view=fitH" type="application/pdf">
-<iframe src="/FinanceTrackerA4.pdf#view=fitH">
+<iframe src="/FinanceTrackerA4.pdf#view=fitH" title="Financial Tracker (PDF)">
   <p>This browser does not support PDFs. Please download the PDF to view it:</p>
 </iframe>
 </object>
