@@ -26,7 +26,7 @@ $34.95 AUD
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping-returns">Shipping & returns details</a>
+<p><a href="/shipping&returns">Shipping & returns details</a>
 </div>
 
 ---
@@ -102,5 +102,5 @@ $34.95 AUD
 {{< button href="https://buy.stripe.com/00w3cw2bH1Djbih7YE2kw00" target="_blank" >}}
 Buy Now! {{< icon "cart" >}}
 {{< /button >}}
-<p><a href="/shipping-returns">Shipping & returns details</a>
+<p><a href="/shipping&returns">Shipping & returns details</a>
 </div>

@@ -22,7 +22,7 @@ We send orders with **Australia Post Domestic Parcel Post**.
 | 1-2 deck(s) | **$10.20** | **2-7 business days** |
 | Multiple decks or class sets | **Contact us for a Quote** | **2-7 business days** |
 
-Prices on this site are in Australian dollars and include GST where applicable. Delivery times are estimates provided by the carrier and are not guaranteed, particularly in regional and remote areas.
+Prices on this site are in Australian dollars. Orrery Designs® is not registered for GST, so no GST is charged. <!--and include GST where applicable.--> Delivery times are estimates provided by the carrier and are not guaranteed, particularly in regional and remote areas.
 
 ### Tracking
 Once your order is dispatched we will email you **an AusPost Parcel tracking number**. Please check your email address at checkout, including your junk folder.
@@ -57,7 +57,7 @@ Nothing on this page limits these rights.
 Refunds are paid to the original payment method. We process an approved refund within **3 business days** of receiving the returned goods or agreeing the refund. After that, your bank or card issuer controls when the money shows in your account, which can take several business days.
 
 ## Contact us
-Orrery Designs®\
+**Orrery Designs®**\
 **ABN: 65 496 592 368**\
 **PO Box 5612, Bundaberg West, QLD, 4670**\
 Email: **[contact@assetcards.com.au](mailto:contact@assetcards.com.au)**.
